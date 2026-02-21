@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush Khaire | Portfolio</title>
+    <meta name="description" content="Portfolio of Ayush Khaire, Digital Engineering Student.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AK<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero fade-in">
+            <div class="hero-content">
+                <h2 class="greeting">Hello, I'm</h2>
+                <h1 class="name">Ayush Khaire</h1>
+                <h3 class="role">Digital Engineering Student</h3>
+                <p class="hero-desc">Building the future with foundational knowledge of Java and Python. Passionate about problem-solving and digital technologies.</p>
+                <div class="hero-btns">
+                    <a href="#about" class="btn btn-primary">Know More</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid container">
+                <div class="glass-card about-card">
+                    <h3>Summary</h3>
+                    <p>Dedicated student currently pursuing Digital Engineering, with foundational knowledge of Java and Python. Seeking to gain practical experience, enhance technical skills, and contribute to real-world projects.</p>
+                </div>
+                <div class="glass-card about-card">
+                    <h3>Specialization</h3>
+                    <p><strong>Digital Engineering:</strong> Currently pursuing Digital Engineering with exposure to digital technologies, problem-solving, and basic programming concepts.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section fade-in">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline container">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2026 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Digital Engineering (Pursuing)</h3>
+                        <p>Golden Gate University, San Francisco</p>
+                    </div>
+                </div>
+                <!-- Alternate classes handled by CSS child pseudo-selectors -->
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 - 2025</div>
+                    <div class="timeline-content">
+                        <h3>Senior Secondary (12th Grade) - Science</h3>
+                        <p>Peoples Education Society</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - 2024</div>
+                    <div class="timeline-content">
+                        <h3>Secondary School (10th Grade)</h3>
+                        <p>New Horizon Public School</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section fade-in">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-container container">
+                <div class="skill-tag glass-card">Java (Basic)</div>
+                <div class="skill-tag glass-card">Python (Basic)</div>
+                <div class="skill-tag glass-card">Object-Oriented Programming</div>
+                <div class="skill-tag glass-card">Problem Solving</div>
+                <div class="skill-tag glass-card">Quick Learner</div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section fade-in">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container container glass-card">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p><a href="mailto:ayushkhaire216@gmail.com">ayushkhaire216@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 9321661375</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Mumbai</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <p><a href="https://linkedin.com/in/ayush" target="_blank" rel="noopener noreferrer">linkedin.com/in/ayush</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Ayush Khaire. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
